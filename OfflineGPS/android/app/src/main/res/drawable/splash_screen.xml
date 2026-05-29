@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Splash screen: dark background with the Alex Maps icon centred -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Dark background matching the icon's own background -->
+    <item>
+        <color android:color="@color/splash_background" />
+    </item>
+
+    <!-- Centred icon, 180dp × 180dp -->
+    <item
+        android:width="180dp"
+        android:height="180dp"
+        android:gravity="center">
+        <bitmap
+            android:src="@drawable/splash_icon"
+            android:gravity="center"
+            android:tileMode="disabled" />
+    </item>
+
+</layer-list>

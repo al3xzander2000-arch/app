@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App brand colours pulled from the icon -->
+    <color name="ic_launcher_background">#0A0C14</color>
+    <color name="splash_background">#0A0C14</color>
+    <color name="colorPrimary">#1A5CFF</color>
+    <color name="colorPrimaryDark">#0A0C14</color>
+    <color name="colorAccent">#4A9EFF</color>
+    <color name="white">#FFFFFF</color>
+</resources>
